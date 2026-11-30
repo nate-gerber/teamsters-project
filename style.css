@@ -1,0 +1,29 @@
+/* Global page styles */
+body {
+  font-family: Arial, monospace;
+  background-color: #f4f4f9;
+  color: #333333;
+  margin: 0;
+  padding: 20px;
+}
+
+/* Heading styles */
+h1 {
+  color: #0056b3;
+  text-align: center;
+}
+
+/* Paragraph styles */
+p {
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+/* Class selector (reusable) */
+.card {
+  background-color: #ffffff;
+  border: 1px solid #dddddd;
+  border-radius: 8px;
+  padding: 16px;
+  margin-top: 20px;
+}
