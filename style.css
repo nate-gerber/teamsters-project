@@ -32,3 +32,17 @@ p {
   padding: 16px;
   margin-top: 20px;
 }
+
+.gallery {
+  display: grid;
+  /* Creates as many 250px+ columns as fit in the screen */
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 16px;
+}
+
+.gallery img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover; /* Prevents stretching/distortion */
+  display: block;    /* Removes tiny bottom whitespace */
+}
